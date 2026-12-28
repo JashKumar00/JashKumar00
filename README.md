@@ -2,7 +2,7 @@
 
 Software developer based in Delhi, India. I’m interested in full-stack engineering and data applications, especially how search, ranking and time-series data shape what users see.
 
-[LinkedIn](https://www.linkedin.com/in/jash-kumar-773a35251/) · [Email](mailto:jashacharya56@gmail.com) · [YouTube](https://www.youtube.com/@KINSIY)
+[LinkedIn](https://www.linkedin.com/in/jash-acharya-773a35251/) · [Email](mailto:jashacharya56@gmail.com) · [YouTube](https://www.youtube.com/@KINSIY)
 
 ## Selected projects
 
